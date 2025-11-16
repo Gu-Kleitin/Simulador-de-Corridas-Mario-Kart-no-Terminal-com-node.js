@@ -1,4 +1,6 @@
 <h1>Desafio de projeto do Felipão: Mario Kart.JS</h1>
+<h2>Formação de node.js da DIO</h2>
+<h3>Quando tiver tempo, planejo fazer as melhorias que foram indicadas na formação</h3>
 
   <table>
         <tr>
